@@ -1,0 +1,59 @@
+# KhetMitra — Empowering Farmers Through Technology
+
+Built for PromptWars Patna | AgriTech Bihar Challenge
+Organized by Hack2Skill, Google for Developers, and Quad AI
+
+------------------------------------------------------------------------
+
+## Overview
+KhetMitra is a lightweight, offline-first, mobile-responsive web application designed specifically for farmers in Bihar. Every season, farmers make hundreds of critical agricultural decisions with incomplete information—ranging from seed and fertilizer selection to early pest detection and fair mandi pricing. KhetMitra bridges this information gap through an intuitive, low-bandwidth interface tailored for entry-level smartphones and patchy rural internet connectivity.
+
+------------------------------------------------------------------------
+
+## Key Features
+
+### 1. Sourcing & Input Cost Optimizer
+* Local Land Unit Support: Calculates agricultural inputs using familiar regional Bihar land measurements (Kattha, Bigha, and Acre).
+* Exact Dosage Prescriber: Computes accurate required quantities of Seeds, Urea, DAP, and MOP for staple crops like Paddy (Dhan), Wheat (Gehun), and Maize (Makka).
+* Fair Price Benchmark: Displays regulated/market price benchmarks so farmers are protected from overcharging by local input dealers.
+
+### 2. Crop Health & Pest Doctor (AI Image Scanning)
+* Live Camera & Photo Scan: Uses WebRTC (getUserMedia) to open a live camera viewfinder right inside the browser (alongside gallery upload) to snap photos of affected crop leaves.
+* AI Disease & Health Detection: Scans leaf images to identify whether the crop is healthy or suffering from pests, fungal infections, or nutrient deficiencies.
+* 3-Step Action Plan: Delivers clear, jargon-free guidance:
+  1. Diagnosis: Exact identification of the crop issue.
+  2. Low-Cost / Organic Remedy: Affordable, locally accessible natural treatments.
+  3. Chemical Alternative: Safe, measured pesticide or fungicide dosage when required.
+* Offline Symptom Cards: Tap-based visual symptom selector for instant offline diagnosis when out in the field.
+
+### 3. Bihar Mandi Price & Net Profit Matcher
+* Regional Market Comparison: Compares live modal prices across key Bihar mandis (Patna, Muzaffarpur, Purnia, Begusarai, Gaya, Bhagalpur).
+* Net Profit Calculator: Factors in crop quantity and transportation distance costs to reveal true net earnings—helping farmers avoid distress selling to local middlemen.
+
+### 4. Regional Language Selector (English Default)
+* Built with English as the default interface language for clarity and automated evaluation, paired with an instant one-tap language switcher supporting Hindi, Bhojpuri, Maithili, and Magahi.
+
+### 5. Offline-First Field Mode & Smart Utilities
+* Offline Resilience: Caches critical crop guides, input calculators, and mandi rates locally so the app remains functional even when mobile data drops in the field.
+* Weather & Irrigation Advisory: Provides real-time hydration guidance (e.g., whether to irrigate today or skip due to expected rainfall).
+* Bihar Krishi Helpline Access: Quick one-tap click-to-call cards for emergency agricultural support and government schemes.
+
+------------------------------------------------------------------------
+
+## Tech Stack
+* Frontend: HTML5, Tailwind CSS, Vanilla JavaScript (Zero heavy framework overhead for ultra-fast loading on basic smartphones)
+* Camera & Media: WebRTC navigator.mediaDevices.getUserMedia API & HTML5 Canvas
+* AI Integration: Google Gemini / Multimodal Vision Prompt Engineering
+* Offline Support: Browser localStorage caching architecture
+
+------------------------------------------------------------------------
+
+## How to Run Locally
+1. Clone this repository:
+   git clone https://github.com/your-username/KhetMitra.git
+2. Open the project folder and double-click index.html (or serve via Live Server / HTTPS for live camera permissions).
+
+------------------------------------------------------------------------
+
+## Impact
+KhetMitra transforms complex agricultural advisory into fast, actionable, and trustworthy decisions—making farming in Bihar cheaper, faster, healthier, and more profitable.
